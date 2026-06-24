@@ -1,0 +1,7 @@
+collective,algorithm,num_nodes,data_size_mb,latency_us,bus_bw_gbps,steps
+AllReduce-LLM,ring,256,512,84621.12,12053.728,2
+AllGather-BERT,tree,256,128,84237.51,3027.155,8
+ReduceScatter-GPT,ring,128,256,44881.99,11318.57,2
+AllReduce-ResNet,recursive_halving,64,48,29502.36,3203.134,7
+AllGather-GNN,tree,256,96,66721.37,2866.398,8
+Broadcast-Init,tree,256,8,5225.36,3050.029,8

@@ -1,0 +1,86 @@
+[
+  {
+    "workload": "LLM-Inference",
+    "avg_latency_ns": 103.71023791926939,
+    "p50_latency_ns": 77.74701492826225,
+    "p95_latency_ns": 418.91888122000006,
+    "p99_latency_ns": 470.3980915667766,
+    "cache_hit_rate": 0.45,
+    "tier_distribution": {
+      "Local-DRAM": 0.29978,
+      "CXL-Tier1": 0.39788,
+      "CXL-Tier2": 0.20436,
+      "CXL-Tier3": 0.09798
+    }
+  },
+  {
+    "workload": "ResNet-Training",
+    "avg_latency_ns": 45.331866433814184,
+    "p50_latency_ns": 5.732931036801211,
+    "p95_latency_ns": 157.96560334747957,
+    "p99_latency_ns": 287.50937779739013,
+    "cache_hit_rate": 0.65,
+    "tier_distribution": {
+      "Local-DRAM": 0.60258,
+      "CXL-Tier1": 0.29886,
+      "CXL-Tier2": 0.09856,
+      "CXL-Tier3": 0.0
+    }
+  },
+  {
+    "workload": "BERT-FineTuning",
+    "avg_latency_ns": 70.24219320731115,
+    "p50_latency_ns": 6.350180329644191,
+    "p95_latency_ns": 283.09335363021665,
+    "p99_latency_ns": 454.57289103777237,
+    "cache_hit_rate": 0.55,
+    "tier_distribution": {
+      "Local-DRAM": 0.50332,
+      "CXL-Tier1": 0.29896,
+      "CXL-Tier2": 0.1482,
+      "CXL-Tier3": 0.04952
+    }
+  },
+  {
+    "workload": "Recommendation",
+    "avg_latency_ns": 228.92255707402077,
+    "p50_latency_ns": 267.44501141318347,
+    "p95_latency_ns": 468.0975109026347,
+    "p99_latency_ns": 488.56237997349086,
+    "cache_hit_rate": 0.2,
+    "tier_distribution": {
+      "Local-DRAM": 0.10104,
+      "CXL-Tier1": 0.1982,
+      "CXL-Tier2": 0.39884,
+      "CXL-Tier3": 0.30192
+    }
+  },
+  {
+    "workload": "GNN-Training",
+    "avg_latency_ns": 135.5909740242085,
+    "p50_latency_ns": 139.62298456196385,
+    "p95_latency_ns": 433.90085462994574,
+    "p99_latency_ns": 473.11847175352534,
+    "cache_hit_rate": 0.35,
+    "tier_distribution": {
+      "Local-DRAM": 0.19712,
+      "CXL-Tier1": 0.39972,
+      "CXL-Tier2": 0.30266,
+      "CXL-Tier3": 0.1005
+    }
+  },
+  {
+    "workload": "Diffusion-Model",
+    "avg_latency_ns": 83.86502023168428,
+    "p50_latency_ns": 7.618650233335713,
+    "p95_latency_ns": 289.2024909094789,
+    "p99_latency_ns": 454.2496626895569,
+    "cache_hit_rate": 0.5,
+    "tier_distribution": {
+      "Local-DRAM": 0.40048,
+      "CXL-Tier1": 0.34958,
+      "CXL-Tier2": 0.20018,
+      "CXL-Tier3": 0.04976
+    }
+  }
+]
